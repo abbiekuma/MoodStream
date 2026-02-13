@@ -65,7 +65,18 @@ New posts are instantly propagated to all active browser tabs without polling.
 npm install
 ```
 
-2. Start Development Server
+2. Configure Environment Variables
+   Create a .env file in the project root:
+
+```
+VITE_APPSYNC_URL=
+VITE_APPSYNC_REGION=
+VITE_APPSYNC_API_KEY=
+```
+
+⚠️ Do NOT commit .env to GitHub.
+
+3. Start Development Server
 
 ```bash
 npm run dev
